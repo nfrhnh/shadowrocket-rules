@@ -18,3 +18,6 @@ DOMAIN-SUFFIX,ios.bugly.qq.com
 DOMAIN-SUFFIX,da.mmarket.com
 DOMAIN-SUFFIX,jzts.cmpassport.com
 DOMAIN-SUFFIX,toblog.tobsnssdk.com
+# Analytics/log intake seen in the Claude rule sources.
+DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com

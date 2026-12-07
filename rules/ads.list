@@ -1,8 +1,8 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 1163
-# DOMAIN: 151
+# UPDATED: 2026-12-07 04:14 UTC
+# TOTAL: 1165
+# DOMAIN: 153
 # DOMAIN-SUFFIX: 515
 # DOMAIN-KEYWORD: 3
 # URL-REGEX: 5
@@ -34,6 +34,7 @@ DOMAIN,log3-applog-hl.fqnovel.com
 DOMAIN,rtlog3-applog-hl.fqnovel.com
 DOMAIN,log5-applog-hl.fqnovel.com
 DOMAIN,rtlog5-applog-hl.fqnovel.com
+DOMAIN,cdn.usefathom.com
 DOMAIN,xapi.ozon.com
 DOMAIN,mc.yango.com
 DOMAIN,clck.yango.com
@@ -41,6 +42,7 @@ DOMAIN,ads.yango.com
 DOMAIN,sentry.sberauto.com
 DOMAIN,ads.icq.com
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,adsapp.dahlmessenger.com
 DOMAIN,ads.dahlmessenger.com
 DOMAIN,stats.dahlmessenger.com

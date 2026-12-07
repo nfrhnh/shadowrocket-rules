@@ -1,8 +1,7 @@
 # NAME: claude
 # DESC: Claude / Anthropic
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 22
-# DOMAIN: 2
+# UPDATED: 2026-12-07 04:14 UTC
+# TOTAL: 20
 # DOMAIN-SUFFIX: 15
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 1
@@ -12,8 +11,6 @@
 # SOURCE: v2fly/domain-list-community data/anthropic
 # SOURCE: vendor/blackmatrix7-Claude.list (frozen copy)
 # SOURCE: custom/claude.list
-DOMAIN,cdn.usefathom.com
-DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,modelcontextprotocol.org
 DOMAIN-SUFFIX,featuregates.org
