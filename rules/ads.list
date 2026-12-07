@@ -1,9 +1,9 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 05:27 UTC
-# TOTAL: 550
+# UPDATED: 2026-12-07 09:20 UTC
+# TOTAL: 551
 # DOMAIN: 152
-# DOMAIN-SUFFIX: 389
+# DOMAIN-SUFFIX: 390
 # DOMAIN-KEYWORD: 4
 # URL-REGEX: 3
 # IP-CIDR: 2
@@ -449,6 +449,7 @@ DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,browser.events.data.msn.cn
 DOMAIN-SUFFIX,gio.ren
+DOMAIN-SUFFIX,cadfmiwa.in
 DOMAIN-SUFFIX,adjust.net.in
 DOMAIN-SUFFIX,api-sdk.datadome.co
 DOMAIN-SUFFIX,jads.co
