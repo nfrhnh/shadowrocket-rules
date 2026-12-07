@@ -2,6 +2,10 @@
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 # Siri endpoints, replacing the upstream "siri" keyword (it also caught siriusxm.com, volcsirius.com, ...).
 DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,api-siri-prod.apple.com
+DOMAIN-SUFFIX,napi-siri-prod.apple.com
+DOMAIN-SUFFIX,nsiri-prod.apple.com
+DOMAIN-SUFFIX,nsiri.apple.com
 DOMAIN-SUFFIX,siri.com
 DOMAIN-SUFFIX,applesiri.cn
 # Mainland Siri/Spotlight suggestions endpoint, same role as smoot.apple.com.
