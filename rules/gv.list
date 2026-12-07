@@ -1,11 +1,10 @@
 # NAME: gv
 # DESC: Google Voice
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 3
-# DOMAIN: 2
+# UPDATED: 2026-12-07 04:19 UTC
+# TOTAL: 2
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 1
 # SOURCE: vendor/blackmatrix7-GoogleVoice.list (frozen copy)
 # SOURCE: custom/gv.list
 DOMAIN,voice.google.com
-DOMAIN,lens.l.google.com
 DOMAIN-SUFFIX,edgedl.me.gvt1.com

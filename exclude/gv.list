@@ -1,0 +1,2 @@
+# Google Lens, not Voice (upstream mislabel); leave it to google.list.
+DOMAIN,lens.l.google.com

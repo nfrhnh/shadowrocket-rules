@@ -1,9 +1,9 @@
 # NAME: gemini
 # DESC: Gemini / Google AI
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 57
+# UPDATED: 2026-12-07 04:19 UTC
+# TOTAL: 56
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 39
+# DOMAIN-SUFFIX: 38
 # DOMAIN-KEYWORD: 3
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/google-ai.list
 # SOURCE: v2fly/domain-list-community data/google-gemini
@@ -47,7 +47,6 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,jules.google.com
-DOMAIN-SUFFIX,apis.google.com
 DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
