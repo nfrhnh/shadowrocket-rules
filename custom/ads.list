@@ -6,8 +6,6 @@ DOMAIN-SUFFIX,us.i.posthog.com
 DOMAIN-SUFFIX,us-assets.i.posthog.com
 DOMAIN-SUFFIX,pulse.walletconnect.org
 DOMAIN-SUFFIX,pulse.walletconnect.com
-DOMAIN-SUFFIX,muf.app-ads-services.com
-DOMAIN-SUFFIX,csp-report.browser-intake-datadoghq.com
 # Existing user rules for anti-bot/telemetry endpoints; these may affect site challenges.
 DOMAIN-SUFFIX,dkapi.geetest.com
 DOMAIN-SUFFIX,api-sdk.datadome.co

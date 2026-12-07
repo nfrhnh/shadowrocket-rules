@@ -1,6 +1,3 @@
 # Existing OpenAI rules.
-DOMAIN,setup.auth.openai.com
-DOMAIN-SUFFIX,auth.openai.com
-DOMAIN,auth0.openai.com
 DOMAIN-KEYWORD,openai
 DOMAIN-SUFFIX,chatgpt.com
