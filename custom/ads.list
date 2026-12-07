@@ -21,3 +21,6 @@ DOMAIN-SUFFIX,toblog.tobsnssdk.com
 # Analytics/log intake seen in the Claude rule sources.
 DOMAIN,cdn.usefathom.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
+# Seen in the phone log (2026-12-07); the old blackmatrix keywords blocked these.
+DOMAIN-SUFFIX,appsflyer.com
+DOMAIN-KEYWORD,browser-intake-

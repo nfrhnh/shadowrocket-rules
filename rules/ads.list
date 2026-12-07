@@ -1,10 +1,10 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 04:14 UTC
+# UPDATED: 2026-12-07 04:42 UTC
 # TOTAL: 1165
-# DOMAIN: 153
+# DOMAIN: 152
 # DOMAIN-SUFFIX: 515
-# DOMAIN-KEYWORD: 3
+# DOMAIN-KEYWORD: 4
 # URL-REGEX: 5
 # IP-CIDR: 489
 # SOURCE: v2fly/domain-list-community data/category-ads-all
@@ -41,7 +41,6 @@ DOMAIN,clck.yango.com
 DOMAIN,ads.yango.com
 DOMAIN,sentry.sberauto.com
 DOMAIN,ads.icq.com
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,adsapp.dahlmessenger.com
 DOMAIN,ads.dahlmessenger.com
@@ -402,13 +401,13 @@ DOMAIN-SUFFIX,cdn.banclip.com
 DOMAIN-SUFFIX,analytics.umetrip.com
 DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
-DOMAIN-SUFFIX,csp-report.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,ios.bugly.qq.com
 DOMAIN-SUFFIX,static.hotjar.com
 DOMAIN-SUFFIX,cpmstar.com
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,collector.xhamster.com
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,adx.36kr.com
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,cfts1tifqr.com
@@ -678,6 +677,7 @@ DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,beizi.biz
 DOMAIN-SUFFIX,trafficfactory.biz
 DOMAIN-SUFFIX,ads.wteam.xyz
+DOMAIN-KEYWORD,browser-intake-
 DOMAIN-KEYWORD,yirujs
 DOMAIN-KEYWORD,-netseer-ipaddr-assoc.xy.fbcdn.net
 DOMAIN-KEYWORD,-netseer-ipaddr-assoc.xz.fbcdn.net
