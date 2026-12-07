@@ -53,6 +53,10 @@ LISTS = {
         ("dlc", "google-gemini", set()),
         ("vendor", "blackmatrix7-Gemini.list", None),
     ]),
+    # Referenced before google.list with PROXY, so YouTube does not follow the GOOGLE group.
+    "youtube": ("YouTube (PROXY)", [
+        ("dlc", "youtube", set()),
+    ]),
     "google": ("Google", [
         ("dlc", "google", set()),
         ("vendor", "blackmatrix7-Google.list", None),

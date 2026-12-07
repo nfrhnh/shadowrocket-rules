@@ -9,6 +9,7 @@
 | `rules/ads.list` | `REJECT` | v2fly 广告/跟踪域名，排除国内 App 品牌；保留个人配置中选定的国际跟踪拦截。Apple Intelligence / Private Relay 域名有排除项。IP 规则只保留阿里云和腾讯的 HTTPDNS 地址。 |
 | `rules/gv.list` | `GVOICE` | Google Voice 上游加个人配置域名。 |
 | `rules/gemini.list` | `GEMINI` | VPSDance、v2fly、Blackmatrix7 和个人 Gemini 服务域名。 |
+| `rules/youtube.list` | `PROXY` | v2fly `youtube`：YouTube 网站、App、视频 CDN（googlevideo）和图片（ytimg、ggpht）。放在 google 之前，YouTube 不跟随 GOOGLE 组。 |
 | `rules/google.list` | `GOOGLE` | v2fly、Blackmatrix7 和个人 Google 关键词规则。 |
 | `rules/apple-ai.list` | `PROXY` | RocM301 Apple-AI、v2fly Apple Intelligence 和个人 Private Relay 域名。放在 Apple 直连规则之前。 |
 | `rules/apple.list` | `DIRECT` | v2fly `apple`（剔除 `beats` 里的仿品/促销站，只留官方 Beats 站点）、Blackmatrix7 `Apple`，以及从原 `Apple_Domain` 挑出的真实 Apple 端点和个人域名/IP。 |
@@ -30,6 +31,7 @@
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/ads.list,REJECT
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/gv.list,GVOICE
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/gemini.list,GEMINI
+RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/youtube.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/google.list,GOOGLE
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/apple-ai.list,PROXY
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/apple.list,DIRECT
