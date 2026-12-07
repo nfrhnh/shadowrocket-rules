@@ -1,11 +1,11 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 04:45 UTC
-# TOTAL: 678
-# DOMAIN: 152
-# DOMAIN-SUFFIX: 515
+# UPDATED: 2026-12-07 04:53 UTC
+# TOTAL: 657
+# DOMAIN: 151
+# DOMAIN-SUFFIX: 497
 # DOMAIN-KEYWORD: 4
-# URL-REGEX: 5
+# URL-REGEX: 3
 # IP-CIDR: 2
 # SOURCE: v2fly/domain-list-community data/category-ads-all
 # SOURCE: vendor/blackmatrix7-Advertising.list (frozen copy)
@@ -55,7 +55,6 @@ DOMAIN,bloodhound.spotify.com
 DOMAIN,adeventtracker.spotify.com
 DOMAIN,sentry.dev-my.com
 DOMAIN,alt-r.my.com
-DOMAIN,apilog-web.acfun.cn
 DOMAIN,adstudio-assets.scdn.co
 DOMAIN,adsapp.stage.telega.info
 DOMAIN,adsapp.telega.info
@@ -192,9 +191,6 @@ DOMAIN-SUFFIX,taboola.com
 DOMAIN-SUFFIX,gz-data.com
 DOMAIN-SUFFIX,gozendata.com
 DOMAIN-SUFFIX,najva.com
-DOMAIN-SUFFIX,adse.wsa.ximalaya.com
-DOMAIN-SUFFIX,adse.ximalaya.com
-DOMAIN-SUFFIX,adbehavior.ximalaya.com
 DOMAIN-SUFFIX,kepler-37b.com
 DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,sigmob.com
@@ -309,10 +305,6 @@ DOMAIN-SUFFIX,ad.api.moji.com
 DOMAIN-SUFFIX,zhugeapi.com
 DOMAIN-SUFFIX,log.zijieapi.com
 DOMAIN-SUFFIX,qwapi.com
-DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
-DOMAIN-SUFFIX,adv.sec.miui.com
-DOMAIN-SUFFIX,tracking.miui.com
-DOMAIN-SUFFIX,adv.sec.intl.miui.com
 DOMAIN-SUFFIX,fenxi.com
 DOMAIN-SUFFIX,msg2.video.qiyi.com
 DOMAIN-SUFFIX,msg.video.qiyi.com
@@ -471,8 +463,6 @@ DOMAIN-SUFFIX,pb.i.sogou.com
 DOMAIN-SUFFIX,wuliao.epro.sogou.com
 DOMAIN-SUFFIX,uranus.sogou.com
 DOMAIN-SUFFIX,lu.sogou.com
-DOMAIN-SUFFIX,ads.service.kugou.com
-DOMAIN-SUFFIX,adserviceretry.kugou.com
 DOMAIN-SUFFIX,ipinyou.com
 DOMAIN-SUFFIX,isms-o.api.my7v.com
 DOMAIN-SUFFIX,ads.api.my7v.com
@@ -482,12 +472,6 @@ DOMAIN-SUFFIX,ads-api-t.my7v.com
 DOMAIN-SUFFIX,mediav.com
 DOMAIN-SUFFIX,realsrv.com
 DOMAIN-SUFFIX,exosrv.com
-DOMAIN-SUFFIX,ad.cctv.com
-DOMAIN-SUFFIX,g3.letv.com
-DOMAIN-SUFFIX,dc.letv.com
-DOMAIN-SUFFIX,ark.letv.com
-DOMAIN-SUFFIX,apple.www.letv.com
-DOMAIN-SUFFIX,da.mgtv.com
 DOMAIN-SUFFIX,log.v2.hunantv.com
 DOMAIN-SUFFIX,da.hunantv.com
 DOMAIN-SUFFIX,log.hunantv.com
@@ -497,7 +481,6 @@ DOMAIN-SUFFIX,adx.xiaodutv.com
 DOMAIN-SUFFIX,appmetrica.yandex.com
 DOMAIN-SUFFIX,metrika.yandex.com
 DOMAIN-SUFFIX,adv.yandex.com
-DOMAIN-SUFFIX,misc.in.duokanbox.com
 DOMAIN-SUFFIX,ssp.api.tappx.com
 DOMAIN-SUFFIX,adinplay.com
 DOMAIN-SUFFIX,evt.mxplay.com
@@ -518,11 +501,9 @@ DOMAIN-SUFFIX,ogury.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,advertisercommunity.com
 DOMAIN-SUFFIX,advertiserscommunity.com
-DOMAIN-SUFFIX,cps.360buy.com
 DOMAIN-SUFFIX,adxprtz.com
 DOMAIN-SUFFIX,z.gds.cnzz.com
 DOMAIN-SUFFIX,w.cnzz.com
-DOMAIN-SUFFIX,ad.12306.cn
 DOMAIN-SUFFIX,a.alimama.cn
 DOMAIN-SUFFIX,iabchina.cn
 DOMAIN-SUFFIX,ads.unitychina.cn
@@ -684,7 +665,5 @@ DOMAIN-KEYWORD,-netseer-ipaddr-assoc.xz.fbcdn.net
 URL-REGEX,/\d+/resolve
 URL-REGEX,/\d+/sign_d
 URL-REGEX,^https?:\/\/app\.58\.com\/api\/log\/
-URL-REGEX,^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$
-URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
 IP-CIDR,119.29.29.98/31,no-resolve
 IP-CIDR,203.107.1.0/24,no-resolve

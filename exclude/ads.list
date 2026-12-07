@@ -13,3 +13,25 @@ DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,apple-dns.net
 # OneSignal push registration is needed by an app in personal.conf; keep it out of REJECT.
 DOMAIN-SUFFIX,onesignal.com
+# Ad/tracker entries for mainland apps not installed on this phone (2026-12-07).
+DOMAIN,apilog-web.acfun.cn
+DOMAIN-SUFFIX,adse.wsa.ximalaya.com
+DOMAIN-SUFFIX,adse.ximalaya.com
+DOMAIN-SUFFIX,adbehavior.ximalaya.com
+DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
+DOMAIN-SUFFIX,adv.sec.miui.com
+DOMAIN-SUFFIX,tracking.miui.com
+DOMAIN-SUFFIX,adv.sec.intl.miui.com
+DOMAIN-SUFFIX,ads.service.kugou.com
+DOMAIN-SUFFIX,adserviceretry.kugou.com
+DOMAIN-SUFFIX,ad.cctv.com
+DOMAIN-SUFFIX,g3.letv.com
+DOMAIN-SUFFIX,dc.letv.com
+DOMAIN-SUFFIX,ark.letv.com
+DOMAIN-SUFFIX,apple.www.letv.com
+DOMAIN-SUFFIX,da.mgtv.com
+DOMAIN-SUFFIX,misc.in.duokanbox.com
+DOMAIN-SUFFIX,cps.360buy.com
+DOMAIN-SUFFIX,ad.12306.cn
+URL-REGEX,^https?:\/\/cdn-1rtb\.caiyunapp\.com/creative/.*$
+URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
