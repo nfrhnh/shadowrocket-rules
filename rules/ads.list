@@ -1,9 +1,9 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
 # UPDATED: 2026-12-07 04:53 UTC
-# TOTAL: 655
+# TOTAL: 654
 # DOMAIN: 151
-# DOMAIN-SUFFIX: 495
+# DOMAIN-SUFFIX: 494
 # DOMAIN-KEYWORD: 4
 # URL-REGEX: 3
 # IP-CIDR: 2
@@ -494,7 +494,6 @@ DOMAIN-SUFFIX,tracker-api.my.com
 DOMAIN-SUFFIX,tracker.my.com
 DOMAIN-SUFFIX,target.my.com
 DOMAIN-SUFFIX,adcolony.com
-DOMAIN-SUFFIX,adivery.com
 DOMAIN-SUFFIX,data.flurry.com
 DOMAIN-SUFFIX,getsentry.com
 DOMAIN-SUFFIX,ogury.com

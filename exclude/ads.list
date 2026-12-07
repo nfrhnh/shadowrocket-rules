@@ -38,3 +38,4 @@ URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
 # Iranian ad networks, not relevant to this phone (2026-12-07).
 DOMAIN-SUFFIX,tapsell.ir
 DOMAIN-SUFFIX,adivery.ir
+DOMAIN-SUFFIX,adivery.com
