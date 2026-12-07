@@ -1,0 +1,2 @@
+# Existing Apple Private Relay proxy endpoint not covered by Apple-AI upstreams.
+DOMAIN-SUFFIX,apple-relay.akamaized.net

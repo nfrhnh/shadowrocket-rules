@@ -1,0 +1,11 @@
+# Existing OpenAI rules and user-added server IPs.
+DOMAIN,setup.auth.openai.com
+DOMAIN-SUFFIX,auth.openai.com
+DOMAIN,auth0.openai.com
+DOMAIN-KEYWORD,openai
+DOMAIN-SUFFIX,chatgpt.com
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,45.76.214.191/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
+IP-CIDR,143.198.200.27/32,no-resolve
+IP-CIDR,159.89.204.203/32,no-resolve

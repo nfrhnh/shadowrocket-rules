@@ -1,0 +1,39 @@
+# Existing direct Apple service roots/IP ranges from default.conf.
+DOMAIN,www-cdn.icloud.com.akadns.net
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mzstatic.com
+IP-CIDR,17.0.0.0/8,no-resolve
+IP-CIDR,2620:149::/32,no-resolve
+IP-CIDR,2403:300::/32,no-resolve
+IP-CIDR,2a01:b740::/32,no-resolve
+# Official Beats sites (the rest of v2fly's beats file is counterfeit shops).
+DOMAIN-SUFFIX,beatsbydre.com
+DOMAIN-SUFFIX,beatsbydre.com.cn
+DOMAIN-SUFFIX,beatsbydre.jp
+DOMAIN-SUFFIX,beatselectronics.com
+DOMAIN-SUFFIX,beatsmusic.com
+# Real Apple endpoints kept from the retired Apple_Domain list.
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,organicfruitapps.com
+DOMAIN-SUFFIX,cdn-apple-mapkit.com
+DOMAIN-SUFFIX,apple-events.akamaized.net
+DOMAIN-SUFFIX,p-events-delivery.akamaized.net
+DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net
+DOMAIN-SUFFIX,itunes.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.mwcname.com
+DOMAIN-SUFFIX,apple.com.mwcloudcdn.com
+DOMAIN-SUFFIX,apple.com.cdn20.com
+DOMAIN-SUFFIX,dispatcher.is.autonavi.com
+DOMAIN-SUFFIX,ls.apple.com.edgesuite.net

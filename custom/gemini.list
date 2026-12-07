@@ -1,0 +1,5 @@
+# Existing Gemini OAuth/service endpoints.
+DOMAIN-SUFFIX,oauth2.googleapis.com
+DOMAIN-SUFFIX,subscriptionsfirstparty-pa.googleapis.com
+DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com

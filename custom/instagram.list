@@ -1,0 +1,5 @@
+# Existing user Instagram rules.
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-KEYWORD,instagram
+DOMAIN-SUFFIX,instagr.am

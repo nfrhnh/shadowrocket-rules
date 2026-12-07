@@ -1,0 +1,38 @@
+# NAME: claude
+# DESC: Claude / Anthropic
+# UPDATED: 2026-12-07 03:36 UTC
+# TOTAL: 24
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 17
+# DOMAIN-KEYWORD: 2
+# IP-CIDR: 1
+# IP-CIDR6: 1
+# IP-ASN: 1
+# SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/anthropic.list
+# SOURCE: v2fly/domain-list-community data/anthropic
+# SOURCE: vendor/blackmatrix7-Claude.list (frozen copy)
+# SOURCE: custom/claude.list
+DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,modelcontextprotocol.org
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,modelcontextprotocol.com
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,client-api.arkoselabs.com
+DOMAIN-SUFFIX,api.revenuecat.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,events.statsigapi.net
+DOMAIN-SUFFIX,modelcontextprotocol.net
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+IP-ASN,399358,no-resolve

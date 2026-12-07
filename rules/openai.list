@@ -1,0 +1,41 @@
+# NAME: openai
+# DESC: OpenAI / ChatGPT
+# UPDATED: 2026-12-07 03:36 UTC
+# TOTAL: 28
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 13
+# DOMAIN-KEYWORD: 2
+# IP-CIDR: 6
+# IP-CIDR6: 1
+# IP-ASN: 1
+# SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/openai.list
+# SOURCE: v2fly/domain-list-community data/openai
+# SOURCE: custom/openai.list
+DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,crixet.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-KEYWORD,chatgpt-async-webps-prod
+DOMAIN-KEYWORD,openai
+IP-CIDR,143.198.200.27/32,no-resolve
+IP-CIDR,159.89.204.203/32,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,45.76.214.191/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
+IP-ASN,401518,no-resolve

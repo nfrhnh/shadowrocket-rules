@@ -1,0 +1,20 @@
+# Existing user-selected tracker/ad blocks.
+DOMAIN-KEYWORD,-netseer-ipaddr-assoc.xz.fbcdn.net
+DOMAIN-KEYWORD,-netseer-ipaddr-assoc.xy.fbcdn.net
+DOMAIN-SUFFIX,api.mixpanel.com
+DOMAIN-SUFFIX,us.i.posthog.com
+DOMAIN-SUFFIX,us-assets.i.posthog.com
+DOMAIN-SUFFIX,pulse.walletconnect.org
+DOMAIN-SUFFIX,pulse.walletconnect.com
+DOMAIN-SUFFIX,muf.app-ads-services.com
+DOMAIN-SUFFIX,csp-report.browser-intake-datadoghq.com
+# Existing user rules for anti-bot/telemetry endpoints; these may affect site challenges.
+DOMAIN-SUFFIX,dkapi.geetest.com
+DOMAIN-SUFFIX,api-sdk.datadome.co
+# Existing user rules for domestic trackers kept on purpose.
+DOMAIN-KEYWORD,yirujs
+DOMAIN-SUFFIX,hm.baidu.com
+DOMAIN-SUFFIX,ios.bugly.qq.com
+DOMAIN-SUFFIX,da.mmarket.com
+DOMAIN-SUFFIX,jzts.cmpassport.com
+DOMAIN-SUFFIX,toblog.tobsnssdk.com

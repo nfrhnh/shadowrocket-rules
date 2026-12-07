@@ -1,0 +1,10 @@
+# Existing Bilibili app/CDN rules from default.conf.
+DOMAIN-SUFFIX,i0.bilistatic.cn
+DOMAIN-KEYWORD,edge.mountaintoys.cn
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,upos-lcdn-cqgl01.solseed.cn
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,bilibili.tv

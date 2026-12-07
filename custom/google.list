@@ -1,0 +1,2 @@
+# Existing broad Google route; additional PROXY exceptions stay in personal.conf.
+DOMAIN-KEYWORD,google
