@@ -1,3 +1,5 @@
 # Existing Claude rules.
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
+# RevenueCat subscription API; kept on CLAUDE at the owner's request (seen routed to CLAUDE in the phone log).
+DOMAIN-SUFFIX,api.revenuecat.com
