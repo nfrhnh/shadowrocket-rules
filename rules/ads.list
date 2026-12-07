@@ -1,9 +1,9 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 04:53 UTC
-# TOTAL: 654
+# UPDATED: 2026-12-07 04:54 UTC
+# TOTAL: 610
 # DOMAIN: 151
-# DOMAIN-SUFFIX: 494
+# DOMAIN-SUFFIX: 450
 # DOMAIN-KEYWORD: 4
 # URL-REGEX: 3
 # IP-CIDR: 2
@@ -166,9 +166,6 @@ DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,unioncom.cc
 DOMAIN-SUFFIX,adjust.world
 DOMAIN-SUFFIX,adtrafficquality.google
-DOMAIN-SUFFIX,adashx.ut.ele.me
-DOMAIN-SUFFIX,v6-adashx.ut.ele.me
-DOMAIN-SUFFIX,h-adashx.ut.ele.me
 DOMAIN-SUFFIX,china-caa.org
 DOMAIN-SUFFIX,chinaciaf.org
 DOMAIN-SUFFIX,webvisor.org
@@ -193,7 +190,6 @@ DOMAIN-SUFFIX,gozendata.com
 DOMAIN-SUFFIX,najva.com
 DOMAIN-SUFFIX,kepler-37b.com
 DOMAIN-SUFFIX,admob.com
-DOMAIN-SUFFIX,sigmob.com
 DOMAIN-SUFFIX,samsungadhub.com
 DOMAIN-SUFFIX,segmenthub.com
 DOMAIN-SUFFIX,mopub.com
@@ -219,9 +215,6 @@ DOMAIN-SUFFIX,static.javhd.com
 DOMAIN-SUFFIX,mgid.com
 DOMAIN-SUFFIX,innovid.com
 DOMAIN-SUFFIX,imglnkd.com
-DOMAIN-SUFFIX,alog.umengcloud.com
-DOMAIN-SUFFIX,cnlogs.umengcloud.com
-DOMAIN-SUFFIX,ulogs.umengcloud.com
 DOMAIN-SUFFIX,advertising.adobe.com
 DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,api2.amplitude.com
@@ -275,21 +268,6 @@ DOMAIN-SUFFIX,ecmc.bdimg.com
 DOMAIN-SUFFIX,p-log.ykimg.com
 DOMAIN-SUFFIX,e.stat.ykimg.com
 DOMAIN-SUFFIX,syh.zybang.com
-DOMAIN-SUFFIX,oc.umeng.com
-DOMAIN-SUFFIX,aaid.umeng.com
-DOMAIN-SUFFIX,new-aaid.umeng.com
-DOMAIN-SUFFIX,audid.umeng.com
-DOMAIN-SUFFIX,resolve.umeng.com
-DOMAIN-SUFFIX,alog.umeng.com
-DOMAIN-SUFFIX,plbslog.umeng.com
-DOMAIN-SUFFIX,aspect-upush.umeng.com
-DOMAIN-SUFFIX,utoken.umeng.com
-DOMAIN-SUFFIX,ar.umeng.com
-DOMAIN-SUFFIX,ccs.umeng.com
-DOMAIN-SUFFIX,alogs.umeng.com
-DOMAIN-SUFFIX,cnlogs.umeng.com
-DOMAIN-SUFFIX,ulogs.umeng.com
-DOMAIN-SUFFIX,alogus.umeng.com
 DOMAIN-SUFFIX,ero-advertising.com
 DOMAIN-SUFFIX,eroadvertising.com
 DOMAIN-SUFFIX,a.adtng.com
@@ -345,12 +323,6 @@ DOMAIN-SUFFIX,googletagservices-cn.com
 DOMAIN-SUFFIX,app-measurement-cn.com
 DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN-SUFFIX,ssacdn.com
-DOMAIN-SUFFIX,atanx2.alicdn.com
-DOMAIN-SUFFIX,alimama.alicdn.com
-DOMAIN-SUFFIX,tce.alicdn.com
-DOMAIN-SUFFIX,baichuan-sdk.alicdn.com
-DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com
-DOMAIN-SUFFIX,atanx.alicdn.com
 DOMAIN-SUFFIX,giocdn.com
 DOMAIN-SUFFIX,addthiscdn.com
 DOMAIN-SUFFIX,theta.sogoucdn.com
@@ -362,11 +334,9 @@ DOMAIN-SUFFIX,sabavision.com
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,browser.events.data.msn.com
 DOMAIN-SUFFIX,reyun.com
-DOMAIN-SUFFIX,acjs.aliyun.com
 DOMAIN-SUFFIX,kuyun.com
 DOMAIN-SUFFIX,applvn.com
 DOMAIN-SUFFIX,a.youdao.com
-DOMAIN-SUFFIX,v6-adashx.ut.cainiao.com
 DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
 DOMAIN-SUFFIX,euads-o.api.leiniao.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -387,12 +357,9 @@ DOMAIN-SUFFIX,ads.yahoo.com
 DOMAIN-SUFFIX,optimus-ads.amap.com
 DOMAIN-SUFFIX,logs.amap.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
-DOMAIN-SUFFIX,adashx.ut.amap.com
-DOMAIN-SUFFIX,v6-adashx.ut.amap.com
 DOMAIN-SUFFIX,cdn.banclip.com
 DOMAIN-SUFFIX,analytics.umetrip.com
 DOMAIN-SUFFIX,ladsp.com
-DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,ios.bugly.qq.com
 DOMAIN-SUFFIX,static.hotjar.com
 DOMAIN-SUFFIX,cpmstar.com
@@ -406,8 +373,6 @@ DOMAIN-SUFFIX,cfts1tifqr.com
 DOMAIN-SUFFIX,mfadsrvr.com
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,googleanalytics.com
-DOMAIN-SUFFIX,adash.man.aliyuncs.com
-DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com
 DOMAIN-SUFFIX,yango-ads.com
 DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,supersonicads.com
@@ -503,15 +468,6 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adxprtz.com
 DOMAIN-SUFFIX,z.gds.cnzz.com
 DOMAIN-SUFFIX,w.cnzz.com
-DOMAIN-SUFFIX,a.alimama.cn
-DOMAIN-SUFFIX,iabchina.cn
-DOMAIN-SUFFIX,ads.unitychina.cn
-DOMAIN-SUFFIX,splash-ads.unitychina.cn
-DOMAIN-SUFFIX,unityads.unitychina.cn
-DOMAIN-SUFFIX,static.sensorsdata.cn
-DOMAIN-SUFFIX,sigmob.cn
-DOMAIN-SUFFIX,g1.tagtic.cn
-DOMAIN-SUFFIX,xy-log.tagtic.cn
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,adslot.uc.cn
 DOMAIN-SUFFIX,zxid-api.mobileservice.cn
