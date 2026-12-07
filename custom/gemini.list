@@ -3,3 +3,6 @@ DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN-SUFFIX,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN-SUFFIX,oauthaccountmanager.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+# Seen from the Gemini iOS app (2026-12-06); also used by other Google apps.
+DOMAIN,signaler-pa.googleapis.com
+DOMAIN,play.googleapis.com

@@ -1,8 +1,8 @@
 # NAME: gemini
 # DESC: Gemini / Google AI
-# UPDATED: 2026-12-07 04:19 UTC
-# TOTAL: 56
-# DOMAIN: 15
+# UPDATED: 2026-12-07 04:32 UTC
+# TOTAL: 58
+# DOMAIN: 17
 # DOMAIN-SUFFIX: 38
 # DOMAIN-KEYWORD: 3
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/google-ai.list
@@ -19,10 +19,12 @@ DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,signaler-pa.googleapis.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,play.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,generativeai.google
