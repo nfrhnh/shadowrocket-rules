@@ -1,8 +1,8 @@
 # NAME: x
 # DESC: X / Twitter and xAI Grok
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 28
-# DOMAIN-SUFFIX: 28
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 27
+# DOMAIN-SUFFIX: 27
 # SOURCE: v2fly/domain-list-community data/x
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grokipedia.com
@@ -15,7 +15,6 @@ DOMAIN-SUFFIX,tweetdeck.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,twitterflightschool.com
 DOMAIN-SUFFIX,twitter.com
-DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grokbot.com

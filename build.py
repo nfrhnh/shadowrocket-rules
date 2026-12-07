@@ -8,6 +8,7 @@ Each list in LISTS is merged from its sources, then custom/<name>.list
 is added and exclude/<name>.list is removed. Standard library only.
 """
 import io
+import ipaddress
 import os
 import re
 import sys
@@ -263,6 +264,29 @@ def optimize(rules):
     return out
 
 
+def shadowed(rule, rejected):
+    """True if a rule in `rejected` (ads.list) matches everything `rule` matches."""
+    t, v = rule
+    for rt, rv in rejected:
+        if t in ("DOMAIN", "DOMAIN-SUFFIX"):
+            if rt == "DOMAIN-SUFFIX" and (v == rv or v.endswith("." + rv)):
+                return True
+            if rt == "DOMAIN" and t == "DOMAIN" and v == rv:
+                return True
+            if rt == "DOMAIN-KEYWORD" and rv in v:
+                return True
+        elif t == "DOMAIN-KEYWORD" and rt == "DOMAIN-KEYWORD" and rv in v:
+            return True
+        elif t in IP_TYPES and rt in IP_TYPES:
+            try:
+                a, b = ipaddress.ip_network(v, strict=False), ipaddress.ip_network(rv, strict=False)
+            except ValueError:
+                continue
+            if a.version == b.version and a.subnet_of(b):
+                return True
+    return False
+
+
 def describe(src):
     if src[0] == "dlc":
         return "v2fly/domain-list-community data/" + src[1]
@@ -285,7 +309,7 @@ def render(name, desc, rules, sources):
     return "\n".join(head + body) + "\n"
 
 
-def build(name, desc, sources):
+def build(name, desc, sources, rejected=None):
     rules = []
     for src in sources:
         if src[0] == "dlc":
@@ -310,18 +334,25 @@ def build(name, desc, sources):
             and any(r[1] == root or r[1].endswith("." + root) for root in BILIBILI_DOMESTIC_SUFFIXES)
         )]
     rules = optimize(rules)
+    if rejected is not None:
+        # ads.list sits first in [Rule]; anything it already matches would never reach this list.
+        rules = [r for r in rules if not shadowed(r, rejected)]
     srcs = [describe(s) for s in sources]
     if os.path.exists(os.path.join(ROOT, "custom", name + ".list")):
         srcs.append(f"custom/{name}.list")
     with open(os.path.join(ROOT, "rules", name + ".list"), "w", encoding="utf-8") as f:
         f.write(render(name, desc, rules, srcs))
-    return len(rules)
+    return rules
 
 
 def main():
     os.makedirs(os.path.join(ROOT, "rules"), exist_ok=True)
+    rejected = None
     for name, (desc, sources) in LISTS.items():
-        print(f"{name:13s} {build(name, desc, sources):6d}")
+        rules = build(name, desc, sources, None if name == "ads" else rejected)
+        if name == "ads":
+            rejected = rules
+        print(f"{name:13s} {len(rules):6d}")
     personal = os.path.join(ROOT, "custom", "personal.conf")
     if os.path.exists(personal):
         with open(personal, encoding="utf-8") as f:

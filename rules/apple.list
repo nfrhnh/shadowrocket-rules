@@ -1,9 +1,9 @@
 # NAME: apple
 # DESC: Apple (DIRECT)
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 868
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 867
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 821
+# DOMAIN-SUFFIX: 820
 # DOMAIN-KEYWORD: 7
 # USER-AGENT: 23
 # IP-CIDR: 13
@@ -324,7 +324,6 @@ DOMAIN-SUFFIX,applezh.com
 DOMAIN-SUFFIX,iphoneunlockimei.com
 DOMAIN-SUFFIX,mac-mini.com
 DOMAIN-SUFFIX,macmini.com
-DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,siri.com
 DOMAIN-SUFFIX,dispatcher.is.autonavi.com
 DOMAIN-SUFFIX,apple-hk.com

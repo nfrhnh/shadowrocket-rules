@@ -1,9 +1,9 @@
 # NAME: facebook
 # DESC: Facebook
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 395
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 394
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 394
+# DOMAIN-SUFFIX: 393
 # SOURCE: v2fly/domain-list-community data/facebook
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN-SUFFIX,facebook.ca
@@ -297,7 +297,6 @@ DOMAIN-SUFFIX,facebookpmdcenter.com
 DOMAIN-SUFFIX,toplayerserver.com
 DOMAIN-SUFFIX,freebs.com
 DOMAIN-SUFFIX,freebasics.com
-DOMAIN-SUFFIX,facebookads.com
 DOMAIN-SUFFIX,facesounds.com
 DOMAIN-SUFFIX,facebookawards.com
 DOMAIN-SUFFIX,facebookstories.com

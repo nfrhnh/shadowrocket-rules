@@ -1,8 +1,8 @@
 # NAME: google
 # DESC: Google
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 548
-# DOMAIN-SUFFIX: 535
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 526
+# DOMAIN-SUFFIX: 513
 # DOMAIN-KEYWORD: 5
 # USER-AGENT: 3
 # IP-CIDR: 5
@@ -181,7 +181,6 @@ DOMAIN-SUFFIX,coova.com
 DOMAIN-SUFFIX,xn--9trs65b.com
 DOMAIN-SUFFIX,picasaweb.com
 DOMAIN-SUFFIX,hindiweb.com
-DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,verilystudyhub.com
 DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,www.pxcc.com
@@ -225,7 +224,6 @@ DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,apture.com
 DOMAIN-SUFFIX,firebase.com
 DOMAIN-SUFFIX,chromercise.com
-DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,thecleversense.com
 DOMAIN-SUFFIX,synergyse.com
 DOMAIN-SUFFIX,pixate.com
@@ -249,7 +247,6 @@ DOMAIN-SUFFIX,tiltbrush.com
 DOMAIN-SUFFIX,haplorrhini.com
 DOMAIN-SUFFIX,postini.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,fflick.com
 DOMAIN-SUFFIX,picnik.com
 DOMAIN-SUFFIX,chromebook.com
@@ -267,11 +264,8 @@ DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,impermium.com
 DOMAIN-SUFFIX,gvt1-cn.com
 DOMAIN-SUFFIX,gvt2-cn.com
-DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,gstatic-cn.com
 DOMAIN-SUFFIX,qiao-cn.com
-DOMAIN-SUFFIX,app-measurement-cn.com
-DOMAIN-SUFFIX,urchin.com
 DOMAIN-SUFFIX,ridepenguin.com
 DOMAIN-SUFFIX,campuslondon.com
 DOMAIN-SUFFIX,youtubeeducation.com
@@ -305,12 +299,8 @@ DOMAIN-SUFFIX,redhotlabs.com
 DOMAIN-SUFFIX,zynamics.com
 DOMAIN-SUFFIX,cloudrobotics.com
 DOMAIN-SUFFIX,crashlytics.com
-DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,screenwisetrends.com
-DOMAIN-SUFFIX,adwords.com
-DOMAIN-SUFFIX,app-analytics-services.com
-DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,verilylifesciences.com
 DOMAIN-SUFFIX,oneworldmanystories.com
 DOMAIN-SUFFIX,gmodules.com
@@ -318,9 +308,7 @@ DOMAIN-SUFFIX,bumptunes.com
 DOMAIN-SUFFIX,cs4hs.com
 DOMAIN-SUFFIX,html5rocks.com
 DOMAIN-SUFFIX,moodstocks.com
-DOMAIN-SUFFIX,adsenseformobileapps.com
 DOMAIN-SUFFIX,1ucrs.com
-DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,chromeexperiments.com
 DOMAIN-SUFFIX,chromestatus.com
 DOMAIN-SUFFIX,brocaproject.com
@@ -333,7 +321,6 @@ DOMAIN-SUFFIX,clickserve.cc-dt.com
 DOMAIN-SUFFIX,wallet.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,fitbit.com
-DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,kaggleusercontent.com
 DOMAIN-SUFFIX,codespot.com
 DOMAIN-SUFFIX,conscrypt.com
@@ -341,7 +328,6 @@ DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,chromecast.com
 DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,nest.com
-DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,pittpatt.com
 DOMAIN-SUFFIX,crrev.com
 DOMAIN-SUFFIX,gv.com
@@ -360,14 +346,10 @@ DOMAIN-SUFFIX,verily.com
 DOMAIN-SUFFIX,studywatchbyverily.com
 DOMAIN-SUFFIX,thinkquarterly.com
 DOMAIN-SUFFIX,charlestonroadregistry.com
-DOMAIN-SUFFIX,adwords-community.com
-DOMAIN-SUFFIX,advertisercommunity.com
-DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,publishproxy.com
 DOMAIN-SUFFIX,oauthz.com
 DOMAIN-SUFFIX,gstatic.cn
 DOMAIN-SUFFIX,g.cn
-DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,gstaticcnapps.cn
 DOMAIN-SUFFIX,gkecnapps.cn
 DOMAIN-SUFFIX,ggpht.cn
@@ -454,12 +436,8 @@ DOMAIN-SUFFIX,go-lang.net
 DOMAIN-SUFFIX,golang.net
 DOMAIN-SUFFIX,dartsearch.net
 DOMAIN-SUFFIX,gongyichuangyi.net
-DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,gonglchuangl.net
 DOMAIN-SUFFIX,dartsearch-cn.net
-DOMAIN-SUFFIX,doubleclick-cn.net
-DOMAIN-SUFFIX,2mdn-cn.net
-DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,onefifteen.net
 DOMAIN-SUFFIX,bumptop.net
 DOMAIN-SUFFIX,cloudfunctions.net

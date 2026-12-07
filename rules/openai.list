@@ -1,8 +1,7 @@
 # NAME: openai
 # DESC: OpenAI / ChatGPT
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 28
-# DOMAIN: 5
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 23
 # DOMAIN-SUFFIX: 13
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 6
@@ -11,11 +10,6 @@
 # SOURCE: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/shadowrocket/openai.list
 # SOURCE: v2fly/domain-list-community data/openai
 # SOURCE: custom/openai.list
-DOMAIN,browser-intake-datadoghq.com
-DOMAIN,o207216.ingest.us.sentry.io
-DOMAIN,o33249.ingest.us.sentry.io
-DOMAIN,o207216.ingest.sentry.io
-DOMAIN,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud

@@ -1,9 +1,9 @@
 # NAME: claude
 # DESC: Claude / Anthropic
-# UPDATED: 2026-12-07 03:36 UTC
-# TOTAL: 24
+# UPDATED: 2026-12-07 04:08 UTC
+# TOTAL: 22
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 17
+# DOMAIN-SUFFIX: 15
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 1
 # IP-CIDR6: 1
@@ -25,8 +25,6 @@ DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,api.revenuecat.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,antspace.dev
