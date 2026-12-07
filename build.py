@@ -333,7 +333,6 @@ def build(name, desc, sources, earlier=None):
     if name == "ads":
         # Filter upstream only; entries in custom/ads.list are the user's own and always kept.
         rules = [r for r in rules if not is_domestic_app_ad(r)]
-    if name == "ads":
         # The frozen IP list is mostly stale single ad-server IPs of mainland apps;
         # keep only the HTTPDNS servers, which forces apps back to system DNS.
         rules = [r for r in rules if r[0] not in IP_TYPES or r[1] in ADS_KEEP_IPS]

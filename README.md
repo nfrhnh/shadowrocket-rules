@@ -21,7 +21,7 @@
 | `rules/facebook.list` | `FACEBOOK` | v2fly `facebook`（不含 WhatsApp、Messenger）。含 Instagram/Threads 也会用到的 `fbcdn` 图片 CDN。 |
 | `rules/x.list` | `X` | v2fly `x`：X/Twitter 和 xAI Grok。 |
 | `rules/telegram.list` | `TELEGRAM` | v2fly `telegram` 加原配置的 Telegram 域名和 IP 段。 |
-| `rules/personal.conf` | 每条使用自身策略 | 从当前 `default.conf` 保留下来的个人规则，例如 Wise、OKX、Telegram、LINE、Instagram、DNS leak 测试站和自定义策略组。复制到 `[Rule]`，不要把它作为一个统一策略的 `RULE-SET`。 |
+| `rules/personal.conf` | 每条使用自身策略 | 个人规则：微软、PayPal、Wise、Neverless、OKX、Hyperliquid、Kraken、Infini、Plasma、ether.fi、LINE、DNS 泄漏测试站、魅族互联和 HoYoverse。复制到 `[Rule]`，不要把它作为一个统一策略的 `RULE-SET`。 |
 
 ## 配置顺序
 
@@ -38,12 +38,9 @@ RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/claude.list,CLAUDE
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/openai.list,OPENAI
 RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/bilibili.list,DIRECT
-RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/instagram.list,INSTAGRAM
-RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/threads.list,THREADS
-RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/facebook.list,FACEBOOK
-RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/x.list,X
-RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/telegram.list,TELEGRAM
 ```
+
+`instagram`、`threads`、`facebook`、`x`、`telegram` 五个列表是可选的，当前配置没有引用（这些服务走 `FINAL`）。要单独分流时，在 `[Proxy Group]` 建同名策略组，并把对应 `RULE-SET` 加在 `bilibili.list` 之后。
 
 然后把 `rules/personal.conf` 的内容复制到这些规则之后、`GEOIP,CN,DIRECT` 和 `FINAL,PROXY` 之前。Apple-AI 必须先于 Apple 的 DIRECT 列表。广告规则排在服务规则前；`exclude/ads.list` 会防止 Apple Intelligence / Private Relay 域名被广告集拦截。
 
