@@ -1,9 +1,9 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
 # UPDATED: 2026-12-07 04:53 UTC
-# TOTAL: 657
+# TOTAL: 655
 # DOMAIN: 151
-# DOMAIN-SUFFIX: 497
+# DOMAIN-SUFFIX: 495
 # DOMAIN-KEYWORD: 4
 # URL-REGEX: 3
 # IP-CIDR: 2
@@ -574,8 +574,6 @@ DOMAIN-SUFFIX,i-mobile.co.jp
 DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,jl3.yjaxa.top
-DOMAIN-SUFFIX,tapsell.ir
-DOMAIN-SUFFIX,adivery.ir
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,click.ali213.net
 DOMAIN-SUFFIX,pbmp.ali213.net
