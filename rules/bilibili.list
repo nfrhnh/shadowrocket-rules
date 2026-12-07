@@ -1,12 +1,11 @@
 # NAME: bilibili
 # DESC: BiliBili (DIRECT)
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 119
+# UPDATED: 2026-12-07 04:23 UTC
+# TOTAL: 112
 # DOMAIN: 53
 # DOMAIN-SUFFIX: 54
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 4
-# IP-CIDR: 7
 # SOURCE: v2fly/domain-list-community data/bilibili
 # SOURCE: vendor/blackmatrix7-BiliBili.list (frozen copy)
 # SOURCE: custom/bilibili.list
@@ -122,10 +121,3 @@ USER-AGENT,*bili*
 USER-AGENT,Bilibili*
 USER-AGENT,bili*
 USER-AGENT,bili-inter*
-IP-CIDR,106.75.74.76/32,no-resolve
-IP-CIDR,111.206.25.147/32,no-resolve
-IP-CIDR,119.3.238.64/32,no-resolve
-IP-CIDR,120.92.108.182/32,no-resolve
-IP-CIDR,120.92.113.99/32,no-resolve
-IP-CIDR,120.92.153.217/32,no-resolve
-IP-CIDR,134.175.207.130/32,no-resolve
