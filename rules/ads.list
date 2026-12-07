@@ -1,9 +1,9 @@
 # NAME: ads
 # DESC: Ads and trackers (REJECT)
-# UPDATED: 2026-12-07 04:58 UTC
-# TOTAL: 546
-# DOMAIN: 150
-# DOMAIN-SUFFIX: 387
+# UPDATED: 2026-12-07 05:27 UTC
+# TOTAL: 550
+# DOMAIN: 152
+# DOMAIN-SUFFIX: 389
 # DOMAIN-KEYWORD: 4
 # URL-REGEX: 3
 # IP-CIDR: 2
@@ -19,6 +19,7 @@ DOMAIN,error-tracking.megamarket.tech
 DOMAIN,tracing-http.megamarket.tech
 DOMAIN,logs.ads.vungle.com
 DOMAIN,analytics.google.com
+DOMAIN,api.sprig.com
 DOMAIN,ads3-normal.zijieapi.com
 DOMAIN,ads5-normal.zijieapi.com
 DOMAIN,ads3-normal-hl.zijieapi.com
@@ -59,6 +60,7 @@ DOMAIN,adsapp.stage.telega.info
 DOMAIN,adsapp.telega.info
 DOMAIN,stats.telega.info
 DOMAIN,stats.dev.telega.info
+DOMAIN,api.bitdrift.io
 DOMAIN,api.carrotquest.io
 DOMAIN,api-eu.carrotquest.io
 DOMAIN,api-ru.carrotquest.io
@@ -469,6 +471,7 @@ DOMAIN-SUFFIX,i-mobile.co.jp
 DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,jl3.yjaxa.top
+DOMAIN-SUFFIX,in.appcenter.ms
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,admusicpic.music.126.net
 DOMAIN-SUFFIX,iadmusicmatvideo.music.126.net
@@ -488,6 +491,7 @@ DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,openxcdn.net
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,ns1p.net
+DOMAIN-SUFFIX,singular.net
 DOMAIN-SUFFIX,adbutter.net
 DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,im-apps.net

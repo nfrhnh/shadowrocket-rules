@@ -1,9 +1,9 @@
 # NAME: apple-ai
 # DESC: Apple Intelligence / Siri / Private Relay (PROXY)
-# UPDATED: 2026-12-07 04:20 UTC
-# TOTAL: 21
+# UPDATED: 2026-12-07 05:27 UTC
+# TOTAL: 22
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 15
+# DOMAIN-SUFFIX: 16
 # SOURCE: https://raw.githubusercontent.com/RocM301/Apple-Rule/refs/heads/main/Apple-AI.list
 # SOURCE: v2fly/domain-list-community data/apple-intelligence
 # SOURCE: custom/apple-ai.list
@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,siri.com
+DOMAIN-SUFFIX,smoot.apple.cn
 DOMAIN-SUFFIX,applesiri.cn
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
