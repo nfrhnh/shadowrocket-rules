@@ -1,8 +1,8 @@
 # NAME: google
 # DESC: Google
-# UPDATED: 2026-12-07 04:08 UTC
-# TOTAL: 526
-# DOMAIN-SUFFIX: 513
+# UPDATED: 2026-12-07 04:09 UTC
+# TOTAL: 523
+# DOMAIN-SUFFIX: 510
 # DOMAIN-KEYWORD: 5
 # USER-AGENT: 3
 # IP-CIDR: 5
@@ -124,7 +124,6 @@ DOMAIN-SUFFIX,youtube.com.gh
 DOMAIN-SUFFIX,youtube.ph
 DOMAIN-SUFFIX,youtube.com.ph
 DOMAIN-SUFFIX,youtube.co.th
-DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,api.ai
 DOMAIN-SUFFIX,pageview.mobi
 DOMAIN-SUFFIX,fastlane.ci
@@ -190,7 +189,6 @@ DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,admeld.com
-DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,xn--flw351e.com
 DOMAIN-SUFFIX,xn--gogl-1nd42e.com
 DOMAIN-SUFFIX,xn--gogl-0nd52e.com
@@ -382,7 +380,6 @@ DOMAIN-SUFFIX,openweave.io
 DOMAIN-SUFFIX,material.io
 DOMAIN-SUFFIX,getmdl.io
 DOMAIN-SUFFIX,gcr.io
-DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,youtube.jo
 DOMAIN-SUFFIX,youtube.com.jo
 DOMAIN-SUFFIX,youtube.no

@@ -264,10 +264,10 @@ def optimize(rules):
     return out
 
 
-def shadowed(rule, rejected):
-    """True if a rule in `rejected` (ads.list) matches everything `rule` matches."""
+def shadowed(rule, earlier):
+    """True if a rule from an earlier list matches everything `rule` matches."""
     t, v = rule
-    for rt, rv in rejected:
+    for rt, rv in earlier:
         if t in ("DOMAIN", "DOMAIN-SUFFIX"):
             if rt == "DOMAIN-SUFFIX" and (v == rv or v.endswith("." + rv)):
                 return True
@@ -309,7 +309,7 @@ def render(name, desc, rules, sources):
     return "\n".join(head + body) + "\n"
 
 
-def build(name, desc, sources, rejected=None):
+def build(name, desc, sources, earlier=None):
     rules = []
     for src in sources:
         if src[0] == "dlc":
@@ -334,9 +334,10 @@ def build(name, desc, sources, rejected=None):
             and any(r[1] == root or r[1].endswith("." + root) for root in BILIBILI_DOMESTIC_SUFFIXES)
         )]
     rules = optimize(rules)
-    if rejected is not None:
-        # ads.list sits first in [Rule]; anything it already matches would never reach this list.
-        rules = [r for r in rules if not shadowed(r, rejected)]
+    if earlier:
+        # Lists are referenced in [Rule] in LISTS order; anything an earlier list
+        # already matches would never reach this one.
+        rules = [r for r in rules if not shadowed(r, earlier)]
     srcs = [describe(s) for s in sources]
     if os.path.exists(os.path.join(ROOT, "custom", name + ".list")):
         srcs.append(f"custom/{name}.list")
@@ -347,11 +348,10 @@ def build(name, desc, sources, rejected=None):
 
 def main():
     os.makedirs(os.path.join(ROOT, "rules"), exist_ok=True)
-    rejected = None
+    earlier = []
     for name, (desc, sources) in LISTS.items():
-        rules = build(name, desc, sources, None if name == "ads" else rejected)
-        if name == "ads":
-            rejected = rules
+        rules = build(name, desc, sources, earlier)
+        earlier += rules
         print(f"{name:13s} {len(rules):6d}")
     personal = os.path.join(ROOT, "custom", "personal.conf")
     if os.path.exists(personal):

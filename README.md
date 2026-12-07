@@ -53,7 +53,7 @@ RULE-SET,https://raw.githubusercontent.com/nfrhnh/shadowrocket-rules/main/rules/
 python3 build.py
 ```
 
-构建会拉取上游最新版、合并 `custom/`、应用 `exclude/`、去重和删除已被父级后缀覆盖的域名，再从其他列表中删掉已被 `ads.list` 拦截的条目（`ads.list` 排在最前，这些条目永远不会命中），然后重写 `rules/`。检查 `git diff -- rules` 后再提交。离线复建可用 `python3 build.py --offline`，前提是 `.cache/` 已有源文件。
+构建会拉取上游最新版、合并 `custom/`、应用 `exclude/`、去重和删除已被父级后缀覆盖的域名，再按下方配置顺序，从每个列表中删掉已被排在它前面的列表匹配的条目（例如被 `ads.list` 拦截的 Google 广告域名、已在 `gemini.list` 里的 Google AI 域名），这些条目永远不会命中；因此请按 README 的顺序引用，然后重写 `rules/`。检查 `git diff -- rules` 后再提交。离线复建可用 `python3 build.py --offline`，前提是 `.cache/` 已有源文件。
 
 `custom/<name>.list` 是某个类别的额外匹配项；`custom/personal.conf` 保存有各自策略组的个人路由；`exclude/<name>.list` 按域名值从对应集合中排除规则。
 
