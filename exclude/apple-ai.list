@@ -1,0 +1,2 @@
+# Too broad; replaced by explicit Siri domains in custom/apple-ai.list.
+DOMAIN-KEYWORD,siri
