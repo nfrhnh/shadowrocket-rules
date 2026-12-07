@@ -102,6 +102,10 @@ LISTS = {
 KEEP = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
         "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT", "URL-REGEX"}
 IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
+ADS_KEEP_IPS = {
+    "203.107.1.0/24",   # Alibaba Cloud HTTPDNS
+    "119.29.29.98/31",  # Tencent DNSPod HTTPDNS
+}
 ORDER = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-WILDCARD", "DOMAIN-KEYWORD",
          "URL-REGEX", "USER-AGENT", "IP-CIDR", "IP-CIDR6", "IP-ASN"]
 
@@ -325,6 +329,10 @@ def build(name, desc, sources, earlier=None):
     if name == "ads":
         # Filter upstream only; entries in custom/ads.list are the user's own and always kept.
         rules = [r for r in rules if not is_domestic_app_ad(r)]
+    if name == "ads":
+        # The frozen IP list is mostly stale single ad-server IPs of mainland apps;
+        # keep only the HTTPDNS servers, which forces apps back to system DNS.
+        rules = [r for r in rules if r[0] not in IP_TYPES or r[1] in ADS_KEEP_IPS]
     rules += read_local("custom", name + ".list")
     drop = {v for _, v in read_local("exclude", name + ".list")}
     rules = [r for r in rules if r[1] not in drop]

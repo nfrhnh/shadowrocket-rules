@@ -13,5 +13,3 @@ DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,apple-dns.net
 # OneSignal push registration is needed by an app in personal.conf; keep it out of REJECT.
 DOMAIN-SUFFIX,onesignal.com
-# Invalid address range from the frozen blackmatrix list.
-IP-CIDR,0.0.0.0/24

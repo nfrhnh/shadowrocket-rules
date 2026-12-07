@@ -6,7 +6,7 @@
 
 | 文件 | 在 Shadowrocket 中的策略 | 来源/用途 |
 |---|---|---|
-| `rules/ads.list` | `REJECT` | v2fly 广告/跟踪域名，排除国内 App 品牌；保留个人配置中选定的国际跟踪拦截。Apple Intelligence / Private Relay 域名有排除项。 |
+| `rules/ads.list` | `REJECT` | v2fly 广告/跟踪域名，排除国内 App 品牌；保留个人配置中选定的国际跟踪拦截。Apple Intelligence / Private Relay 域名有排除项。IP 规则只保留阿里云和腾讯的 HTTPDNS 地址。 |
 | `rules/gv.list` | `GVOICE` | Google Voice 上游加个人配置域名。 |
 | `rules/gemini.list` | `GEMINI` | VPSDance、v2fly、Blackmatrix7 和个人 Gemini 服务域名。 |
 | `rules/google.list` | `GOOGLE` | v2fly、Blackmatrix7 和个人 Google 关键词规则。 |
