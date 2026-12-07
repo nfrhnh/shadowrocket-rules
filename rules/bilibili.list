@@ -1,9 +1,9 @@
 # NAME: bilibili
 # DESC: BiliBili (DIRECT)
-# UPDATED: 2026-12-07 04:33 UTC
-# TOTAL: 61
+# UPDATED: 2026-12-07 09:06 UTC
+# TOTAL: 63
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 52
+# DOMAIN-SUFFIX: 54
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 4
 # SOURCE: v2fly/domain-list-community data/bilibili
@@ -36,6 +36,7 @@ DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,biligo.com
+DOMAIN-SUFFIX,nexusedgeio.com
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,bilibilipay.com
 DOMAIN-SUFFIX,bili22.cn
@@ -46,6 +47,7 @@ DOMAIN-SUFFIX,i0.bilistatic.cn
 DOMAIN-SUFFIX,upos-lcdn-cqgl01.solseed.cn
 DOMAIN-SUFFIX,biligame.cn
 DOMAIN-SUFFIX,bilibiligame.cn
+DOMAIN-SUFFIX,nexitech.cn
 DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilibilipay.cn
