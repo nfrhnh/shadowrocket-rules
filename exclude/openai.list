@@ -1,3 +1,5 @@
 # Single rented cloud IPs (DigitalOcean); reverse DNS now points at unrelated sites.
 IP-CIDR,24.199.123.28/32
 IP-CIDR,64.23.132.171/32
+# ai.com no longer belongs to OpenAI (now a separate AI-agent product; checked 2026-12-06).
+DOMAIN-SUFFIX,ai.com
