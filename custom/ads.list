@@ -29,3 +29,7 @@ DOMAIN,api.bitdrift.io
 DOMAIN-SUFFIX,in.appcenter.ms
 # Clickadu ad network.
 DOMAIN-SUFFIX,cadfmiwa.in
+# Marketing/engagement SDKs and event pipelines: MoEngage, Braze, Hightouch.
+DOMAIN-SUFFIX,sdk-01.moengage.com
+DOMAIN-SUFFIX,sdk.iad-04.braze.com
+DOMAIN-SUFFIX,us-east-1.hightouch-events.com
