@@ -41,9 +41,6 @@ BRAND = {
 LISTS = {
     "ads": ("Ads and trackers (REJECT)", [
         ("dlc", "category-ads-all", {"cn"}),
-        # IP blocks and URL-REGEX only: they block Alibaba/Tencent HTTPDNS.
-        # Its keyword rules are skipped because they caused false positives.
-        ("vendor", "blackmatrix7-Advertising.list", {"IP-CIDR", "IP-CIDR6", "URL-REGEX"}),
     ]),
     "gemini": ("Gemini / Google AI", [
         ("list", VPS + "google-ai.list", "gemini"),
@@ -104,10 +101,20 @@ LISTS = {
 KEEP = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
         "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT", "URL-REGEX"}
 IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
-ADS_KEEP_IPS = {
-    "203.107.1.0/24",   # Alibaba Cloud HTTPDNS
-    "119.29.29.98/31",  # Tencent DNSPod HTTPDNS
-}
+# US-based device: drop ad domains of Russian-language services from the upstream
+# set. Brands are v2fly data files; the TLDs and names catch what they miss.
+RU_AD_BRANDS = ("avito", "carrotquest", "kontur", "mailru-group", "mindbox", "mts-ru",
+                "ozon", "rostelecom", "sber", "sberbank", "wildberries", "x5", "yandex")
+RU_AD_TLDS = (".ru", ".su", ".by", ".kz", ".yandex")
+RU_AD_RE = re.compile(r"yandex|yango|(^|\.)(vk|icq)\.|vk-portal|vk-analytics|ozon|carrot|dashly"
+                      r"|mindbox|megamarket|viqeo|dahlmessenger|telega\.info|dev-my|mradx|smailru"
+                      r"|(^|\.)my\.(com|games)$|x5media|sberauto|webvisor")
+# China-app and China smart-TV ad names that is_domestic_app_ad does not catch.
+CN_AD_RE = re.compile(r"zijieapi|fqnovel|tobsnssdk|bdurl|csjplatform|kwai|ykimg|qiyi|hunantv|xiaodutv"
+                      r"|umtrack|reyun|kuyun|zhuge|giocdn|(^|\.)gio\.ren$|hiido|wetvinfo|umetrip|zybang"
+                      r"|gamersky|36kr|126\.net|127\.net|bcebos|ipinyou|mediav|qhupdate|cpatrk"
+                      r"|leiniao|huan\.tv|huantest|joyplus|my7v"
+                      r"|cnaa123|china-caa|chinaciaf|mvad\.com|fenxi\.com|yfanads|optaim|unioncom\.cc|hwwt8|shuxinyc")
 ORDER = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-WILDCARD", "DOMAIN-KEYWORD",
          "URL-REGEX", "USER-AGENT", "IP-CIDR", "IP-CIDR6", "IP-ASN"]
 
@@ -331,9 +338,10 @@ def build(name, desc, sources, earlier=None):
     if name == "ads":
         # Filter upstream only; entries in custom/ads.list are the user's own and always kept.
         rules = [r for r in rules if not is_domestic_app_ad(r)]
-        # The frozen IP list is mostly stale single ad-server IPs of mainland apps;
-        # keep only the HTTPDNS servers, which forces apps back to system DNS.
-        rules = [r for r in rules if r[0] not in IP_TYPES or r[1] in ADS_KEEP_IPS]
+        russian = {v for n in RU_AD_BRANDS for _, v, _ in dlc_resolve(n)}
+        rules = [r for r in rules if not (
+            r[1] in russian or r[1].endswith(RU_AD_TLDS) or RU_AD_RE.search(r[1])
+            or CN_AD_RE.search(r[1]))]
     rules += read_local("custom", name + ".list")
     drop = {v for _, v in read_local("exclude", name + ".list")}
     rules = [r for r in rules if r[1] not in drop]
