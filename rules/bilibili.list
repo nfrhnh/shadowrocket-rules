@@ -1,9 +1,9 @@
 # NAME: bilibili
 # DESC: BiliBili (DIRECT)
-# UPDATED: 2026-12-26 03:02 UTC
-# TOTAL: 64
+# UPDATED: 2026-12-26 03:36 UTC
+# TOTAL: 62
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 54
+# DOMAIN-SUFFIX: 52
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 4
 # IP-CIDR: 1
@@ -26,12 +26,10 @@ DOMAIN-SUFFIX,bilicdn5.com
 DOMAIN-SUFFIX,yo9.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,hdslb.com.w.kunlunhuf.com
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,sharejoytech.com
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,biliapi.com
-DOMAIN-SUFFIX,hdslb.com.w.kunlunpi.com
 DOMAIN-SUFFIX,biliintl.com
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,acgvideo.com

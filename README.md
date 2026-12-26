@@ -11,7 +11,7 @@
 | `rules/youtube.list` | `PROXY` | v2fly `youtube`：YouTube 网站、App、视频 CDN（googlevideo）和图片（ytimg、ggpht）。放在 google 之前，YouTube 不跟随 GOOGLE 组。 |
 | `rules/google.list` | `Google` | v2fly、Blackmatrix7、个人 Google 关键词规则，以及原 gv 列表合并进来的 Google Voice 域名（blackmatrix7 GoogleVoice 上游，Lens 除外）。 |
 | `rules/apple-ai.list` | `PROXY` | RocM301 Apple-AI、v2fly Apple Intelligence 和个人 Private Relay 域名。放在 Apple 直连规则之前。 |
-| `rules/apple.list` | `DIRECT` | v2fly `apple`（剔除 `beats` 里的仿品/促销站，只留官方 Beats 站点）、Blackmatrix7 `Apple`，以及从原 `Apple_Domain` 挑出的真实 Apple 端点和个人域名/IP。 |
+| `rules/apple.list` | `DIRECT` | `custom/apple.list` 中人工挑选的在用 Apple 域名和 IP，加 Blackmatrix7 `Apple` 的关键词、UA 和 IP。不用 v2fly `apple`，它大多是防御性注册域名。 |
 | `rules/claude.list` | `Claude` | VPSDance、v2fly、Blackmatrix7 和原配置中的 Anthropic/Claude 域名与 IP 段。另按个人选择保留 `api.revenuecat.com`（订阅管理）。Stripe、Intercom、Auth0、Statsig 等多个 App 共用的第三方服务不在其中，走 `FINAL`。 |
 | `rules/openai.list` | `OPENAI` | VPSDance、v2fly 和原配置中的 OpenAI 域名/IP。 |
 | `rules/bilibili.list` | `DIRECT` | v2fly、Blackmatrix7 和个人 Bilibili 域名。过滤国内游戏、漫画、支付等独立子服务；保留国际版及 Bilibili 共享域名/CDN。 |

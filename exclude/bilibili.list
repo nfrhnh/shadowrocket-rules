@@ -59,3 +59,6 @@ DOMAIN,1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com
 DOMAIN,1gr5dgmttgha1hcj38yzdkqy.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com
+# Dead CDN CNAME targets (checked 2026-12-25).
+DOMAIN-SUFFIX,hdslb.com.w.kunlunhuf.com
+DOMAIN-SUFFIX,hdslb.com.w.kunlunpi.com

@@ -1,2 +1,4 @@
 # Too broad; replaced by explicit Siri domains in custom/apple-ai.list.
 DOMAIN-KEYWORD,siri
+# No longer resolves (checked 2026-12-25).
+DOMAIN,mask-api.fe.apple-dns.net

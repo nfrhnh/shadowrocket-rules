@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,ios.bugly.qq.com
 DOMAIN-SUFFIX,da.mmarket.com
 DOMAIN-SUFFIX,jzts.cmpassport.com
 DOMAIN-SUFFIX,toblog.tobsnssdk.com
+DOMAIN-SUFFIX,tobapplog.tobsnssdk.com
 # Analytics/log intake seen in the Claude rule sources.
 DOMAIN,cdn.usefathom.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
@@ -21,7 +22,6 @@ DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-KEYWORD,browser-intake-
 # Seen in the phone log (2026-12-07): attribution, surveys, log upload, crash analytics.
 DOMAIN-SUFFIX,singular.net
-DOMAIN,api.sprig.com
 DOMAIN,api.bitdrift.io
 DOMAIN-SUFFIX,in.appcenter.ms
 # Clickadu ad network.

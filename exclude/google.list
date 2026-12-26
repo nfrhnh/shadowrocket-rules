@@ -2,3 +2,13 @@
 DOMAIN-SUFFIX,shattered.io
 # Google Lens, not Voice (upstream mislabel, from the former gv exclude); leave it to google.list.
 DOMAIN,lens.l.google.com
+# No longer resolve on public DNS (checked 2026-12-25).
+DOMAIN-SUFFIX,app-measurement.net
+DOMAIN-SUFFIX,certificate-transparency.dev
+DOMAIN-SUFFIX,chromercise.com
+DOMAIN-SUFFIX,gvt0.com
+DOMAIN-SUFFIX,onefifteen.net
+DOMAIN-SUFFIX,unfiltered.news
+DOMAIN-SUFFIX,xn--flw351e.com
+DOMAIN-SUFFIX,xn--gogl-0nd52e.com
+DOMAIN-SUFFIX,xn--ggle-55da.com

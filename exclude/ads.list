@@ -149,3 +149,15 @@ DOMAIN-SUFFIX,click.ali213.net
 DOMAIN-SUFFIX,pbmp.ali213.net
 DOMAIN-SUFFIX,51y5.net
 DOMAIN-SUFFIX,img-bss.csdn.net
+# No longer resolve on public DNS (checked 2026-12-25).
+DOMAIN-SUFFIX,api-secure.eu.amplitude.com
+DOMAIN-SUFFIX,cfts1tifqr.com
+DOMAIN-SUFFIX,data.flurry.com
+DOMAIN-SUFFIX,jl3.yjaxa.top
+DOMAIN-SUFFIX,kepler-37b.com
+DOMAIN-SUFFIX,lqc006.com
+DOMAIN-SUFFIX,mobileads.google.com
+DOMAIN-SUFFIX,s4yxaqyq95.com
+DOMAIN-SUFFIX,samsungadhub.com
+# Handled by REJECT-DROP rules in the phone config, ahead of this list.
+DOMAIN-SUFFIX,app-analytics-services.com

@@ -25,13 +25,33 @@ DOMAIN-SUFFIX,beatsmusic.com
 # Real Apple endpoints kept from the retired Apple_Domain list.
 DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,organicfruitapps.com
-DOMAIN-SUFFIX,cdn-apple-mapkit.com
 DOMAIN-SUFFIX,apple-events.akamaized.net
 DOMAIN-SUFFIX,p-events-delivery.akamaized.net
 DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net
 DOMAIN-SUFFIX,itunes.com.edgekey.net
 DOMAIN-SUFFIX,apple.com.mwcname.com
-DOMAIN-SUFFIX,apple.com.mwcloudcdn.com
 DOMAIN-SUFFIX,apple.com.cdn20.com
 DOMAIN-SUFFIX,dispatcher.is.autonavi.com
 DOMAIN-SUFFIX,ls.apple.com.edgesuite.net
+# Domains in use, picked from v2fly apple (2026-12-25).
+DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple.cn
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-dns.cn
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple-livephotoskit.com
+DOMAIN-SUFFIX,icloud-content.com.cn
+DOMAIN-SUFFIX,icloud.com.edgekey.net
+DOMAIN-SUFFIX,mac.com
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,itun.es
+DOMAIN-SUFFIX,appsto.re
+DOMAIN-SUFFIX,applemusic.com
+DOMAIN-SUFFIX,shazam.com
+DOMAIN-SUFFIX,tryrating.com
+DOMAIN-SUFFIX,swift.org
+DOMAIN-SUFFIX,webkit.org
+DOMAIN-SUFFIX,cups.org
+DOMAIN-SUFFIX,foundationdb.org
+DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com
+DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com

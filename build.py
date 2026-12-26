@@ -61,9 +61,8 @@ LISTS = {
         ("dlc", "apple-intelligence", set()),
     ]),
     "apple": ("Apple (DIRECT)", [
-        # v2fly apple minus its beats include (~550 counterfeit shop domains);
-        # the official Beats sites are listed in custom/apple.list instead.
-        ("dlc-minus", "apple", "beats"),
+        # v2fly's apple file is not used: it is mostly defensive registrations and
+        # typo domains no device contacts. The working ones are in custom/apple.list.
         ("vendor", "blackmatrix7-Apple.list", None),
     ]),
     "claude": ("Claude / Anthropic", [
@@ -303,8 +302,6 @@ def shadowed(rule, earlier):
 def describe(src):
     if src[0] == "dlc":
         return "v2fly/domain-list-community data/" + src[1]
-    if src[0] == "dlc-minus":
-        return f"v2fly/domain-list-community data/{src[1]} without " + ", ".join("data/" + n for n in src[2:])
     if src[0] == "vendor":
         return "vendor/" + src[1] + " (frozen copy)"
     return src[1]
@@ -327,9 +324,6 @@ def build(name, desc, sources, earlier=None):
     for src in sources:
         if src[0] == "dlc":
             rules += from_dlc(src[1], src[2])
-        elif src[0] == "dlc-minus":
-            sub = {v for n in src[2:] for _, v, _ in dlc_resolve(n)}
-            rules += [r for r in from_dlc(src[1], set()) if r[1] not in sub]
         elif src[0] == "vendor":
             rules += read_local("vendor", src[1], src[2])
         else:

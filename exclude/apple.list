@@ -15,3 +15,5 @@ DOMAIN-SUFFIX,12diasderegalosdeitunes.gt
 DOMAIN-SUFFIX,12diasderegalosdeitunes.hn
 DOMAIN-SUFFIX,12diasderegalosdeitunes.pe
 DOMAIN-SUFFIX,12joursdecadeauxdeitunes.com
+# Already covered by DOMAIN-SUFFIX,apple.com.
+DOMAIN-KEYWORD,buy.itunes.apple.com

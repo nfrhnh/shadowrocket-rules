@@ -1,8 +1,8 @@
 # NAME: google
 # DESC: Google (incl. Google Voice)
-# UPDATED: 2026-12-26 02:05 UTC
-# TOTAL: 352
-# DOMAIN-SUFFIX: 339
+# UPDATED: 2026-12-26 03:36 UTC
+# TOTAL: 344
+# DOMAIN-SUFFIX: 331
 # DOMAIN-KEYWORD: 5
 # USER-AGENT: 3
 # IP-CIDR: 5
@@ -81,7 +81,6 @@ DOMAIN-SUFFIX,thinkquarterly.co.uk
 DOMAIN-SUFFIX,goo.gl
 DOMAIN-SUFFIX,x.team
 DOMAIN-SUFFIX,area120.com
-DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,on2.com
 DOMAIN-SUFFIX,gvt2.com
@@ -93,7 +92,6 @@ DOMAIN-SUFFIX,gvt5.com
 DOMAIN-SUFFIX,gvt6.com
 DOMAIN-SUFFIX,gvt7.com
 DOMAIN-SUFFIX,gvt9.com
-DOMAIN-SUFFIX,xn--ggle-55da.com
 DOMAIN-SUFFIX,txvia.com
 DOMAIN-SUFFIX,deja.com
 DOMAIN-SUFFIX,projectara.com
@@ -114,9 +112,7 @@ DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,admeld.com
-DOMAIN-SUFFIX,xn--flw351e.com
 DOMAIN-SUFFIX,xn--gogl-1nd42e.com
-DOMAIN-SUFFIX,xn--gogl-0nd52e.com
 DOMAIN-SUFFIX,quickoffice.com
 DOMAIN-SUFFIX,webappfieldguide.com
 DOMAIN-SUFFIX,madewithcode.com
@@ -143,7 +139,6 @@ DOMAIN-SUFFIX,neverware.com
 DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,apture.com
 DOMAIN-SUFFIX,firebase.com
-DOMAIN-SUFFIX,chromercise.com
 DOMAIN-SUFFIX,thecleversense.com
 DOMAIN-SUFFIX,synergyse.com
 DOMAIN-SUFFIX,pixate.com
@@ -216,6 +211,7 @@ DOMAIN-SUFFIX,zynamics.com
 DOMAIN-SUFFIX,cloudrobotics.com
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,screenwisetrends.com
+DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,verilylifesciences.com
 DOMAIN-SUFFIX,oneworldmanystories.com
 DOMAIN-SUFFIX,gmodules.com
@@ -291,7 +287,6 @@ DOMAIN-SUFFIX,womenwill.com.br
 DOMAIN-SUFFIX,plus.codes
 DOMAIN-SUFFIX,fastlane.tools
 DOMAIN-SUFFIX,nexus
-DOMAIN-SUFFIX,unfiltered.news
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,coova.net
 DOMAIN-SUFFIX,picasaweb.net
@@ -303,12 +298,10 @@ DOMAIN-SUFFIX,dartsearch.net
 DOMAIN-SUFFIX,gongyichuangyi.net
 DOMAIN-SUFFIX,gonglchuangl.net
 DOMAIN-SUFFIX,dartsearch-cn.net
-DOMAIN-SUFFIX,onefifteen.net
 DOMAIN-SUFFIX,bumptop.net
 DOMAIN-SUFFIX,cloudfunctions.net
 DOMAIN-SUFFIX,stxmosquitoproject.net
 DOMAIN-SUFFIX,ampproject.net
-DOMAIN-SUFFIX,app-measurement.net
 DOMAIN-SUFFIX,appbridge.it
 DOMAIN-SUFFIX,hangout
 DOMAIN-SUFFIX,v8.dev
@@ -332,7 +325,6 @@ DOMAIN-SUFFIX,opensourceinsight.dev
 DOMAIN-SUFFIX,dart.dev
 DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,gateway.dev
-DOMAIN-SUFFIX,certificate-transparency.dev
 DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,slides.new
 DOMAIN-SUFFIX,whats.new
