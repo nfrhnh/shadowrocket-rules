@@ -1,2 +1,8 @@
 # Existing broad Google route; additional PROXY exceptions stay in personal.conf.
 DOMAIN-KEYWORD,google
+# Existing Google Voice route (merged from the former gv list).
+DOMAIN-SUFFIX,edgedl.me.gvt1.com
+DOMAIN,voice.google.com
+# Google Voice / Fi calling and SMS backend; old Google Voice domain.
+DOMAIN-SUFFIX,telephony.goog
+DOMAIN-SUFFIX,googlevoice.com

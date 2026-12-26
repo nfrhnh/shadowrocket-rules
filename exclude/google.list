@@ -1,2 +1,4 @@
 # shattered.io is no longer a Google site (checked 2026-12-06).
 DOMAIN-SUFFIX,shattered.io
+# Google Lens, not Voice (upstream mislabel, from the former gv exclude); leave it to google.list.
+DOMAIN,lens.l.google.com

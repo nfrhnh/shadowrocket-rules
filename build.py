@@ -45,9 +45,6 @@ LISTS = {
         # Its keyword rules are skipped because they caused false positives.
         ("vendor", "blackmatrix7-Advertising.list", {"IP-CIDR", "IP-CIDR6", "URL-REGEX"}),
     ]),
-    "gv": ("Google Voice", [
-        ("vendor", "blackmatrix7-GoogleVoice.list", None),
-    ]),
     "gemini": ("Gemini / Google AI", [
         ("list", VPS + "google-ai.list", "gemini"),
         ("dlc", "google-gemini", set()),
@@ -57,9 +54,10 @@ LISTS = {
     "youtube": ("YouTube (PROXY)", [
         ("dlc", "youtube", set()),
     ]),
-    "google": ("Google", [
+    "google": ("Google (incl. Google Voice)", [
         ("dlc", "google", set()),
         ("vendor", "blackmatrix7-Google.list", None),
+        ("vendor", "blackmatrix7-GoogleVoice.list", None),
     ]),
     "apple-ai": ("Apple Intelligence / Siri / Private Relay (PROXY)", [
         ("list", ROCM, None),
